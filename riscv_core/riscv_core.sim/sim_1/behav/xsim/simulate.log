@@ -1,0 +1,20 @@
+Time resolution is 1 ps
+
+---- Register File Contents ----
+  x0 = 0 (0x00000000)
+  x1 = 5 (0x00000005)
+  x2 = 3 (0x00000003)
+  x3 = 8 (0x00000008)
+  x4 = 3 (0x00000003)
+  x5 = 8 (0x00000008)
+  x6 = 13 (0x0000000d)
+  x7 = 0 (0x00000000)
+  x8 = 0 (0x00000000)
+  x9 = 0 (0x00000000)
+--------------------------------
+  mem[0] = 8 (0x00000008)
+
+===================================
+   RISCV CORE INTEGRATION PASSED   
+===================================
+$finish called at time : 530 ns : File "C:/Users/HP/Desktop/XSTudies/Projects/RISC_V_CPU/riscv_core/riscv_core.srcs/sim_1/new/tb_riscv_core.sv" Line 107
