@@ -19,13 +19,7 @@
 
 ## 🧠 Architecture
 
-```mermaid
-flowchart LR
-    IF["📥 IF<br/>Fetch"] --> ID["🔍 ID<br/>Decode"] --> EX["⚙️ EX<br/>Execute"] --> MEM["💾 MEM<br/>Memory"] --> WB["✅ WB<br/>Write back"]
-    MEM -. forward .-> EX
-    WB -. forward .-> EX
-    EX -. branch flush .-> IF
-```
+<div align="center"><img src="architecture.svg" alt="5-stage pipeline block diagram" width="100%"></div>
 
 ## ✨ Highlights
 
@@ -64,7 +58,8 @@ add  x6, x5, x1     # x6 = 13  -> LEDs
 ```
 ├── code/          # Verilog design (.v) and testbenches (.sv)
 ├── riscv_core/    # Vivado project
-├── board.jpg
+├── architecture.svg
+├── board1.jpeg
 └── README.md
 ```
 
