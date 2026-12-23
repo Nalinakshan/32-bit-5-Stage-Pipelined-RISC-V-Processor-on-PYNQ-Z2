@@ -9,7 +9,7 @@
 ![Board](https://img.shields.io/badge/FPGA-PYNQ--Z2-e01f27?style=for-the-badge)
 ![Tool](https://img.shields.io/badge/Tool-Vivado-2e7d32?style=for-the-badge)
 
-<img src="board.jpeg" alt="PYNQ-Z2 LEDs showing 13 in binary" width="600">
+<img src="board1.jpeg" alt="PYNQ-Z2 LEDs showing 13 in binary" width="600">
 
 **💡 The CPU computes 13 and shows it on the LEDs: `1101`**
 
